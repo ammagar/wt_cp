@@ -1,0 +1,95 @@
+/* Mobile First */
+
+.appointment-page{
+  padding:20px;
+  background:#f4f7fb;
+  min-height:100vh;
+}
+
+.page-title{
+  text-align:center;
+  color:#1976d2;
+  margin-bottom:20px;
+}
+
+.appointment-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.form-field{
+  display:flex;
+  align-items:center;
+  background:white;
+  border-radius:10px;
+  padding:12px;
+  border:1px solid #e0e0e0;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea{
+  border:none;
+  outline:none;
+  width:100%;
+  font-size:16px;
+  background:transparent;
+}
+
+.icon{
+  color:#1976d2;
+  margin-right:10px;
+  font-size:18px;
+}
+
+.textarea textarea{
+  height:80px;
+  resize:none;
+}
+
+.submit-btn{
+  margin-top:10px;
+  background:#1976d2;
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:600;
+}
+
+.submit-btn:hover{
+  background:#0d47a1;
+}
+
+/* Tablet */
+
+@media(min-width:768px){
+
+  .appointment-page{
+    max-width:700px;
+    margin:auto;
+  }
+
+}
+
+/* Desktop */
+
+@media(min-width:1024px){
+
+  .appointment-form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+  }
+
+  .textarea{
+    grid-column:1 / span 2;
+  }
+
+  .submit-btn{
+    grid-column:1 / span 2;
+  }
+
+}

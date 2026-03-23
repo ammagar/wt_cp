@@ -1,0 +1,69 @@
+.addmedicine-page{
+  padding:20px;
+  max-width:900px;
+  margin:auto;
+}
+
+.page-title{
+  font-size:24px;
+  font-weight:600;
+  margin-bottom:25px;
+}
+
+/* Form */
+
+.medicine-form{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+}
+
+/* Form Group */
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group label{
+  font-weight:500;
+  margin-bottom:6px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.form-group input{
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:15px;
+}
+
+/* Button */
+
+.submit-btn{
+  background:#1976d2;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.submit-btn:hover{
+  background:#125ea9;
+}
+
+/* Desktop Layout */
+
+@media(min-width:768px){
+  .medicine-form{
+    grid-template-columns:1fr 1fr;
+  }
+  .submit-btn{
+    grid-column:span 2;
+    width:200px;
+  }
+}

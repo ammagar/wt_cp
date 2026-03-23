@@ -1,0 +1,93 @@
+/* Mobile First */
+
+.reorder-page{
+  padding:20px;
+  background:#f4f7fb;
+  min-height:100vh;
+}
+
+.page-title{
+  text-align:center;
+  color:#1976d2;
+  margin-bottom:20px;
+}
+
+.appointment-list{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.appointment-card{
+  background:white;
+  border-radius:12px;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.patient-name{
+  font-weight:600;
+}
+
+.icon{
+  color:#1976d2;
+  margin-right:6px;
+}
+
+.reorder-buttons{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.btn-up,
+.btn-down{
+  border:none;
+  width:40px;
+  height:40px;
+  border-radius:8px;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.btn-up{
+  background:#1976d2;
+}
+
+.btn-down{
+  background:#42a5f5;
+}
+
+.btn-up:hover{
+  background:#0d47a1;
+}
+
+.btn-down:hover{
+  background:#1e88e5;
+}
+
+/* Tablet */
+
+@media(min-width:768px){
+
+  .appointment-list{
+    max-width:700px;
+    margin:auto;
+  }
+
+}
+
+/* Desktop */
+
+@media(min-width:1024px){
+
+  .appointment-card{
+    padding:18px 25px;
+  }
+
+}

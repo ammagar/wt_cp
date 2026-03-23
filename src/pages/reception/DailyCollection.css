@@ -1,0 +1,116 @@
+.daily-page{
+  padding:20px;
+  max-width:100%;
+  margin:auto;
+}
+
+.page-title{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:20px;
+}
+
+/* Total Card */
+
+.total-card{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  background:#4CAF50;
+  color:white;
+  padding:20px;
+  border-radius:10px;
+  margin-bottom:25px;
+}
+
+.total-icon{
+  font-size:28px;
+}
+
+/* Payment List */
+
+.payment-list{
+  max-height:450px;
+  overflow-y:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+/* Card */
+
+.payment-card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.08);
+}
+
+.payment-info{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+
+.patient-name{
+  font-weight:600;
+}
+
+.service{
+  color:#555;
+}
+
+.time{
+  font-size:14px;
+  color:#777;
+}
+
+.payment-right{
+  text-align:right;
+}
+
+.amount{
+  font-size:18px;
+  font-weight:600;
+  color:#2e7d32;
+}
+
+.method{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:14px;
+  color:#555;
+  justify-content:flex-end;
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+  .payment-card{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .payment-right{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+  }
+
+}
+
+/* Desktop */
+
+@media (min-width:768px){
+
+  .daily-page{
+    padding:40px;
+  }
+
+}

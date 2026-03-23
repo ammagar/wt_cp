@@ -1,0 +1,95 @@
+.followup-page{
+  padding:20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.page-title{
+  font-size:24px;
+  font-weight:600;
+  margin-bottom:20px;
+}
+
+/* Form */
+
+.followup-form{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+  margin-bottom:25px;
+}
+
+.followup-form input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.followup-form button{
+  background:#1976d2;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* List */
+
+.followup-list{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+/* Card */
+
+.followup-card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px;
+  background:white;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.followup-info{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+
+.patient{
+  font-weight:600;
+}
+
+.date{
+  color:#555;
+}
+
+.reason{
+  font-size:14px;
+}
+
+.status{
+  background:#ff9800;
+  color:white;
+  padding:6px 10px;
+  border-radius:6px;
+  font-size:13px;
+}
+
+/* Desktop */
+
+@media(min-width:768px){
+
+  .followup-form{
+    grid-template-columns:1fr 1fr 2fr auto;
+  }
+
+  .followup-form button{
+    height:40px;
+  }
+
+}

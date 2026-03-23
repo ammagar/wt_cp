@@ -1,0 +1,139 @@
+.appointment-container{
+  display:flex;
+  justify-content:center;
+  padding:50px 20px;
+  background:linear-gradient(135deg,#e8f0ff,#f7fbff);
+  min-height:85vh;
+}
+
+.appointment-card{
+  background:white;
+  width:100%;
+  max-width:700px;
+  padding:40px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.appointment-card h2{
+  text-align:center;
+  color:#1a73e8;
+  margin-bottom:30px;
+}
+
+.appointment-form{
+  display:flex;
+  flex-direction:column;
+}
+
+.appointment-form label{
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.appointment-form input,
+.appointment-form textarea{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  margin-bottom:20px;
+}
+
+textarea{
+  resize:none;
+  min-height:80px;
+}
+
+/* doctor cards */
+
+.doctor-list{
+  display:flex;
+  gap:15px;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+}
+
+.doctor-card{
+  flex:1;
+  min-width:150px;
+  background:#f5f8ff;
+  border-radius:10px;
+  padding:15px;
+  text-align:center;
+  cursor:pointer;
+  border:2px solid transparent;
+  transition:0.3s;
+}
+
+.doctor-card:hover{
+  transform:translateY(-3px);
+}
+
+.doctor-card.active{
+  border:2px solid #1a73e8;
+  background:#eaf2ff;
+}
+
+.doctor-icon{
+  font-size:28px;
+  color:#1a73e8;
+}
+
+/* time slots */
+
+.time-slots{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.slot{
+  padding:8px 14px;
+  border:none;
+  background:#eef3ff;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.slot.active{
+  background:#1a73e8;
+  color:white;
+}
+
+/* button */
+
+.book-btn{
+  background:#1a73e8;
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.book-btn:hover{
+  background:#1558c0;
+}
+
+/* responsive */
+
+@media(max-width:600px){
+
+  .appointment-card{
+    padding:25px;
+  }
+
+  .doctor-list{
+    flex-direction:column;
+  }
+.date-picker{
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  margin-bottom:20px;
+}
+}

@@ -1,0 +1,112 @@
+.bill-page{
+  padding:20px;
+  background:#f4f7fb;
+  min-height:100vh;
+}
+
+.page-title{
+  text-align:center;
+  color:#1976d2;
+  margin-bottom:20px;
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  align-items:center;
+}
+
+.bill-card{
+  background:white;
+  border-radius:12px;
+  padding:18px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Patient */
+
+.patient-info{
+  margin-bottom:15px;
+}
+
+.patient-info p{
+  margin:5px 0;
+  font-weight:500;
+}
+
+.icon{
+  color:#1976d2;
+  margin-right:6px;
+}
+
+/* Table */
+
+.bill-table{
+  margin-top:10px;
+}
+
+.table-header{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr;
+  font-weight:600;
+  padding-bottom:8px;
+  border-bottom:1px solid #ddd;
+}
+
+.table-row{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr;
+  padding:8px 0;
+  border-bottom:1px solid #f0f0f0;
+}
+
+/* Total */
+
+.total-row{
+  display:flex;
+  justify-content:space-between;
+  font-size:18px;
+  font-weight:600;
+  margin-top:15px;
+  color:#2e7d32;
+}
+
+/* Button */
+
+.print-btn{
+  margin-top:20px;
+  width:100%;
+  padding:14px;
+  background:#1976d2;
+  border:none;
+  color:white;
+  border-radius:10px;
+  font-size:16px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+}
+
+.print-btn:hover{
+  background:#0d47a1;
+}
+
+/* Tablet */
+
+@media(min-width:768px){
+
+  .bill-page{
+    max-width:700px;
+    margin:auto;
+  }
+
+}
+
+/* Desktop */
+
+@media(min-width:1024px){
+
+  .bill-card{
+    padding:25px;
+  }
+
+}

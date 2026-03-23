@@ -1,0 +1,357 @@
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+}
+
+/* Card */
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px 25px;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  text-align: center;
+
+  animation: fadeIn 0.6s ease;
+}
+
+/* Logo */
+.logo {
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+/* Heading */
+.auth-card h2 {
+  margin-top: 10px;
+  color: #1565c0;
+  font-weight: 600;
+}
+
+/* Role Tabs */
+.role-tabs {
+  display: flex;
+  margin: 20px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e3f2fd;
+}
+
+.role-tabs button {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.role-tabs button:hover {
+  background: rgba(30, 136, 229, 0.1);
+}
+
+.role-tabs button.active {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  font-weight: 600;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Input */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f9fbff;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.input-group:hover {
+  border-color: #90caf9;
+}
+
+.input-group:focus-within {
+  border-color: #1e88e5;
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.15);
+}
+
+.input-group svg {
+  margin-right: 10px;
+  color: #1e88e5;
+  font-size: 14px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Button */
+.auth-btn {
+  margin-top: 10px;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(21, 101, 192, 0.3);
+}
+
+/* Switch */
+.switch-text {
+  margin-top: 18px;
+  color: #555;
+  font-size: 14px;
+}
+
+.switch-text span {
+  margin-left: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1e88e5;
+  transition: 0.2s;
+}
+
+.switch-text span:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 18px;
+    border-radius: 18px;
+  }
+
+  .logo {
+    height: 50px;
+  }
+
+  .auth-btn {
+    font-size: 15px;
+  }
+}.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+}
+
+/* Card */
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px 25px;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  text-align: center;
+
+  animation: fadeIn 0.6s ease;
+}
+
+/* Logo */
+.logo {
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+/* Heading */
+.auth-card h2 {
+  margin-top: 10px;
+  color: #1565c0;
+  font-weight: 600;
+}
+
+/* Role Tabs */
+.role-tabs {
+  display: flex;
+  margin: 20px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e3f2fd;
+}
+
+.role-tabs button {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.role-tabs button:hover {
+  background: rgba(30, 136, 229, 0.1);
+}
+
+.role-tabs button.active {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  font-weight: 600;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Input */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f9fbff;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.input-group:hover {
+  border-color: #90caf9;
+}
+
+.input-group:focus-within {
+  border-color: #1e88e5;
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.15);
+}
+
+.input-group svg {
+  margin-right: 10px;
+  color: #1e88e5;
+  font-size: 14px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Button */
+.auth-btn {
+  margin-top: 10px;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(21, 101, 192, 0.3);
+}
+
+/* Switch */
+.switch-text {
+  margin-top: 18px;
+  color: #555;
+  font-size: 14px;
+}
+
+.switch-text span {
+  margin-left: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1e88e5;
+  transition: 0.2s;
+}
+
+.switch-text span:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 18px;
+    border-radius: 18px;
+  }
+
+  .logo {
+    height: 50px;
+  }
+
+  .auth-btn {
+    font-size: 15px;
+  }
+}
